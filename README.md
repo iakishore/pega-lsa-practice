@@ -9,3 +9,7 @@ Open `index.html` in a modern browser once uploaded, or use the GitHub Pages sit
 The application is intended for personal learning. It is not an official Pega examination or endorsed by Pegasystems. Third-party trademarks and content remain the property of their respective owners.
 
 See LICENSE for terms covering the original application code.
+
+## Answer Accuracy Disclaimer
+
+Every effort has been made to ensure that the answers and explanations provided in this practice quiz are accurate. However, some answers or explanations may be incorrect, incomplete, or outdated. Users are encouraged to verify them against official Pega documentation and Pega Academy learning materials. This quiz is intended as a supplementary learning resource, not an authoritative answer key.
